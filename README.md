@@ -14,7 +14,7 @@ reachable only by `/name`, never by the model.
 | | |
 |---|---|
 | Upstream | [github.com/mattpocock/skills][upstream] (MIT), synced daily |
-| DSH | `>=0.2.0-rc.1 <0.3.0-0` |
+| DSH | `>=0.2.0-rc.1 <0.4.0-0` |
 | Runtime deps | none |
 
 ## Who needs this
